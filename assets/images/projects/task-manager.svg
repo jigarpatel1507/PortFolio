@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg-grad-tm" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#311b92"/>
+    </linearGradient>
+    <linearGradient id="card-grad-tm" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.95"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#bg-grad-tm)"/>
+
+  <!-- Grid Pattern -->
+  <g stroke="rgba(255,255,255,0.04)" stroke-width="1">
+    <line x1="0" y1="100" x2="800" y2="100"/>
+    <line x1="0" y1="250" x2="800" y2="250"/>
+    <line x1="0" y1="400" x2="800" y2="400"/>
+    <line x1="200" y1="0" x2="200" y2="500"/>
+    <line x1="400" y1="0" x2="400" y2="500"/>
+    <line x1="600" y1="0" x2="600" y2="500"/>
+  </g>
+
+  <!-- App Window Frame -->
+  <rect x="80" y="60" width="640" height="380" rx="12" fill="url(#card-grad-tm)" stroke="rgba(99,102,241,0.4)" stroke-width="2"/>
+
+  <!-- Header Bar -->
+  <path d="M 80,72 Q 80,60 92,60 L 708,60 Q 720,60 720,72 L 720,100 L 80,100 Z" fill="#0f172a"/>
+  <circle cx="110" cy="80" r="6" fill="#ef4444"/>
+  <circle cx="130" cy="80" r="6" fill="#f59e0b"/>
+  <circle cx="150" cy="80" r="6" fill="#10b981"/>
+
+  <!-- App Title Banner -->
+  <rect x="100" y="115" width="580" height="70" rx="8" fill="rgba(99,102,241,0.12)" stroke="rgba(99,102,241,0.3)"/>
+  <text x="125" y="146" font-family="sans-serif" font-size="22" font-weight="bold" fill="#ffffff">Task Manager</text>
+  <text x="125" y="168" font-family="sans-serif" font-size="13" fill="#a5b4fc">Full-Stack MERN Task &amp; Productivity App</text>
+
+  <!-- Badges -->
+  <rect x="500" y="138" width="70" height="22" rx="11" fill="#6366f1"/>
+  <text x="512" y="153" font-family="sans-serif" font-size="11" font-weight="bold" fill="#ffffff">React</text>
+  <rect x="580" y="138" width="80" height="22" rx="11" fill="#10b981"/>
+  <text x="593" y="153" font-family="sans-serif" font-size="11" font-weight="bold" fill="#ffffff">Node.js</text>
+
+  <!-- Kanban Columns Mockup -->
+  <!-- Column 1: To Do -->
+  <rect x="100" y="205" width="180" height="215" rx="8" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.08)"/>
+  <rect x="115" y="220" width="70" height="14" rx="4" fill="#ef4444"/>
+  <rect x="115" y="248" width="150" height="45" rx="6" fill="rgba(255,255,255,0.06)"/>
+  <rect x="125" y="260" width="100" height="8" rx="2" fill="#ffffff"/>
+  <rect x="125" y="274" width="60" height="6" rx="2" fill="#94a3b8"/>
+
+  <rect x="115" y="303" width="150" height="45" rx="6" fill="rgba(255,255,255,0.06)"/>
+  <rect x="125" y="315" width="110" height="8" rx="2" fill="#ffffff"/>
+  <rect x="125" y="329" width="70" height="6" rx="2" fill="#94a3b8"/>
+
+  <!-- Column 2: In Progress -->
+  <rect x="300" y="205" width="180" height="215" rx="8" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.08)"/>
+  <rect x="315" y="220" width="90" height="14" rx="4" fill="#f59e0b"/>
+  <rect x="315" y="248" width="150" height="50" rx="6" fill="rgba(99,102,241,0.2)" stroke="rgba(99,102,241,0.4)"/>
+  <rect x="325" y="260" width="110" height="8" rx="2" fill="#ffffff"/>
+  <rect x="325" y="274" width="80" height="6" rx="2" fill="#a5b4fc"/>
+
+  <rect x="315" y="308" width="150" height="45" rx="6" fill="rgba(255,255,255,0.06)"/>
+  <rect x="325" y="320" width="90" height="8" rx="2" fill="#ffffff"/>
+
+  <!-- Column 3: Completed -->
+  <rect x="500" y="205" width="180" height="215" rx="8" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.08)"/>
+  <rect x="515" y="220" width="80" height="14" rx="4" fill="#10b981"/>
+  <rect x="515" y="248" width="150" height="45" rx="6" fill="rgba(16,185,129,0.15)"/>
+  <rect x="525" y="260" width="100" height="8" rx="2" fill="#ffffff"/>
+  <rect x="525" y="274" width="60" height="6" rx="2" fill="#6ee7b7"/>
+</svg>
