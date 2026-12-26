@@ -119,8 +119,8 @@ export const SITE_CONFIG = {
   secondaryGithubUrl: 'https://github.com/jigardevit1009',
   secondaryGithubUsername: 'jigardevit1009',
   linkedinUrl: 'https://www.linkedin.com/in/patel-jigar-a98809222',
-  resumeUrl: 'https://drive.google.com/file/d/1K-XBJdyq8KhkXxGFO03xw1xN4VFP6FA5/view?usp=sharing',
-  resumeEmbedUrl: 'https://drive.google.com/file/d/1K-XBJdyq8KhkXxGFO03xw1xN4VFP6FA5/preview',
+  resumeUrl: 'https://drive.google.com/file/d/1hMv_bE-KQES1y1P8JWHJ1dPRjBx_DFqm/view?usp=sharing',
+  resumeEmbedUrl: 'https://drive.google.com/file/d/1hMv_bE-KQES1y1P8JWHJ1dPRjBx_DFqm/preview',
   formspreeEndpoint: 'https://formspree.io/f/mvgpzvjg',
   siteUrl: 'https://jigarpatel1507.github.io/PortFolio/',
   heroSummary:
