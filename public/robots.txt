@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jigarpatel1507.github.io/PortFolio/sitemap.xml
